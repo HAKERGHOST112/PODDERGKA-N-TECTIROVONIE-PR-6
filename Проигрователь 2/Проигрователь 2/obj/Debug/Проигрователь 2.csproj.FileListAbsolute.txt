@@ -1,0 +1,62 @@
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\bin\Debug\Проигрователь 2.exe.config
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\bin\Debug\Проигрователь 2.exe
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\bin\Debug\Проигрователь 2.pdb
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.Asio.dll
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.Core.dll
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.dll
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.Midi.dll
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.Wasapi.dll
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.WinForms.dll
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.WinMM.dll
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\bin\Debug\System.Security.AccessControl.dll
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.xml
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.Asio.xml
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.Core.xml
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.Midi.xml
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.Wasapi.xml
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.WinForms.xml
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.WinMM.xml
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\bin\Debug\System.Security.AccessControl.xml
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\obj\Debug\Проигрователь 2.csproj.AssemblyReference.cache
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\obj\Debug\Проигрователь_2.Form1.resources
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\obj\Debug\Проигрователь_2.Properties.Resources.resources
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\obj\Debug\Проигрователь 2.csproj.GenerateResource.cache
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\obj\Debug\Проигрователь 2.csproj.CoreCompileInputs.cache
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\obj\Debug\________.6ED0AA4F.Up2Date
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\obj\Debug\Проигрователь 2.exe
+C:\Users\GLSSIK\source\repos\Проигрователь 2\Проигрователь 2\obj\Debug\Проигрователь 2.pdb
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\bin\Debug\Проигрователь 2.exe.config
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\bin\Debug\Проигрователь 2.exe
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\bin\Debug\Проигрователь 2.pdb
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.Asio.dll
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.Core.dll
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.dll
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.Midi.dll
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.Wasapi.dll
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.WinForms.dll
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.WinMM.dll
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\bin\Debug\System.Security.AccessControl.dll
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.xml
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.Asio.xml
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.Core.xml
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.Midi.xml
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.Wasapi.xml
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.WinForms.xml
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\bin\Debug\NAudio.WinMM.xml
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\bin\Debug\System.Security.AccessControl.xml
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\obj\Debug\Проигрователь 2.csproj.AssemblyReference.cache
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\obj\Debug\Проигрователь_2.Form1.resources
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\obj\Debug\Проигрователь_2.Properties.Resources.resources
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\obj\Debug\Проигрователь 2.csproj.GenerateResource.cache
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\obj\Debug\Проигрователь 2.csproj.CoreCompileInputs.cache
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\obj\Debug\________.6ED0AA4F.Up2Date
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\obj\Debug\Проигрователь 2.exe
+C:\Users\koa93\OneDrive\Рабочий стол\Проигрователь 2\Проигрователь 2\obj\Debug\Проигрователь 2.pdb
